@@ -318,7 +318,7 @@ class GeneticAlgorithm:
         inefficiency = ((initial_dist - final_dist) / initial_dist) * 100 if initial_dist > 0 else 0
 
         socketio.emit('best_route', {
-            'generation': "MUTLAK OPTİMUM (3-Opt)",
+            'generation': "ОСТАТОЧНА РОТАЦІЯ (Локальне покращення 3-Opt)",
             'distance': round(final_dist, 2),
             'distance_h': round(total_straight_dist, 2),
             'distance_o': round(final_dist, 2),
